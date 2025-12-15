@@ -1,0 +1,162 @@
+{
+  "pipeline" : {
+    "@class" : "Pipeline",
+    "resourceId" : "pip-flightpipelinedre9-682949",
+    "name" : "flight_pipeline",
+    "description" : "",
+    "kind" : "Pipeline",
+    "type" : "IndexTabularDataFlow",
+    "resourcePath" : "Pipeline/flight_pipeline.json",
+    "config" : {
+      "@class" : "SimplePipeline",
+      "dataflow" : {
+        "@class" : "IndexTabularDataFlow",
+        "id" : "a2ede4ac-5f61-487a-9475-e17bd12e6f57",
+        "name" : "",
+        "activateLineage" : false,
+        "scheduling" : {
+          "expression" : "9999 weeks"
+        },
+        "source" : {
+          "storageName" : "flight_osb",
+          "projectId" : "dp-trainingdp-943573",
+          "resourceId" : "flight_osb"
+        },
+        "filter" : {
+          "prefix" : "flight/",
+          "prependSourcePrefix" : true
+        },
+        "tabular_dataformat" : {
+          "@class" : "CSVDataformat",
+          "attributesMapping" : [ {
+            "attribute_name" : "air_time",
+            "className" : "Flight",
+            "packageName" : "package",
+            "attribute_type" : {
+              "dataType" : "Decimal",
+              "dataStructure" : "Singleton"
+            }
+          }, {
+            "attribute_name" : "arr_delay_new",
+            "className" : "Flight",
+            "packageName" : "package",
+            "attribute_type" : {
+              "dataType" : "Decimal",
+              "dataStructure" : "Singleton"
+            }
+          }, {
+            "attribute_name" : "cancelled",
+            "className" : "Flight",
+            "packageName" : "package",
+            "attribute_type" : {
+              "dataType" : "String",
+              "dataStructure" : "Singleton"
+            }
+          }, {
+            "attribute_name" : "crs_dep_time",
+            "className" : "Flight",
+            "packageName" : "package",
+            "attribute_type" : {
+              "dataType" : "String",
+              "dataStructure" : "Singleton"
+            }
+          }, {
+            "attribute_name" : "day_of_week",
+            "className" : "Flight",
+            "packageName" : "package",
+            "attribute_type" : {
+              "dataType" : "Integer",
+              "dataStructure" : "Singleton"
+            }
+          }, {
+            "attribute_name" : "dest",
+            "className" : "Flight",
+            "packageName" : "package",
+            "attribute_type" : {
+              "dataType" : "String",
+              "dataStructure" : "Singleton"
+            }
+          }, {
+            "attribute_name" : "distance",
+            "className" : "Flight",
+            "packageName" : "package",
+            "attribute_type" : {
+              "dataType" : "Decimal",
+              "dataStructure" : "Singleton"
+            }
+          }, {
+            "attribute_name" : "diverted",
+            "className" : "Flight",
+            "packageName" : "package",
+            "attribute_type" : {
+              "dataType" : "String",
+              "dataStructure" : "Singleton"
+            }
+          }, {
+            "attribute_name" : "fl_date",
+            "className" : "Flight",
+            "packageName" : "package",
+            "attribute_type" : {
+              "dataType" : "Date",
+              "dataStructure" : "Singleton"
+            }
+          }, {
+            "attribute_name" : "month",
+            "className" : "Flight",
+            "packageName" : "package",
+            "attribute_type" : {
+              "dataType" : "Integer",
+              "dataStructure" : "Singleton"
+            }
+          }, {
+            "attribute_name" : "op_carrier_airline_id",
+            "className" : "Flight",
+            "packageName" : "package",
+            "attribute_type" : {
+              "dataType" : "String",
+              "dataStructure" : "Singleton"
+            }
+          }, {
+            "attribute_name" : "origin",
+            "className" : "Flight",
+            "packageName" : "package",
+            "attribute_type" : {
+              "dataType" : "String",
+              "dataStructure" : "Singleton"
+            }
+          }, {
+            "attribute_name" : "year",
+            "className" : "Flight",
+            "packageName" : "package",
+            "attribute_type" : {
+              "dataType" : "Integer",
+              "dataStructure" : "Singleton"
+            }
+          } ],
+          "format" : "Custom Format",
+          "valueSeparator" : ",",
+          "firstLineHeader" : true,
+          "quoteCharacter" : "\"",
+          "escapeCharacter" : "\\",
+          "nullString" : "",
+          "characterSet" : "UTF-8"
+        },
+        "index_target" : {
+          "indexUnit" : "flight_and_weather_data",
+          "projectId" : "dp-trainingdp-943573",
+          "resourceId" : "flight_and_weather_data",
+          "isSingleClass" : true,
+          "className" : "Flight",
+          "packageName" : "package"
+        },
+        "processing" : {
+          "expression" : ""
+        },
+        "pushOnly" : false
+      }
+    }
+  },
+  "version" : {
+    "value" : "1.1"
+  }
+}

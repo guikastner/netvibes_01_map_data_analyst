@@ -1,0 +1,144 @@
+{
+  "storage" : {
+    "@class" : "IndexUnit",
+    "resourceId" : "flight_and_weather_data",
+    "name" : "flight_and_weather_data",
+    "description" : "data storage for flight and weather data (2 classes)",
+    "kind" : "Storage",
+    "type" : "IndexUnit",
+    "resourcePath" : "Storage/flight_and_weather_data.json",
+    "config" : {
+      "datamodel" : {
+        "classes" : [ {
+          "name" : "Flight",
+          "parents" : [ ],
+          "pkg" : "package",
+          "attributes" : [ {
+            "name" : "year",
+            "type" : {
+              "dataType" : "Integer",
+              "dataStructure" : "Singleton"
+            }
+          },{
+            "name" : "month",
+            "type" : {
+              "dataType" : "Integer",
+              "dataStructure" : "Singleton"
+            }
+          }, {
+            "name" : "day_of_week",
+            "type" : {
+              "dataType" : "Integer",
+              "dataStructure" : "Singleton"
+            }
+          }, {
+            "name" : "fl_date",
+            "type" : {
+              "dataType" : "Date",
+              "dataStructure" : "Singleton"
+            }
+          }, {
+            "name" : "op_carrier_airline_id",
+            "type" : {
+              "dataType" : "String",
+              "dataStructure" : "Singleton"
+            }
+          }, {
+            "name" : "origin",
+            "type" : {
+              "dataType" : "String",
+              "dataStructure" : "Singleton"
+            }
+          }, {
+            "name" : "dest",
+            "type" : {
+              "dataType" : "String",
+              "dataStructure" : "Singleton"
+            }
+          }, {
+            "name" : "crs_dep_time",
+            "type" : {
+              "dataType" : "String",
+              "dataStructure" : "Singleton"
+            }
+          }, {
+            "name" : "cancelled",
+            "type" : {
+              "dataType" : "String",
+              "dataStructure" : "Singleton"
+            }
+          }, {
+            "name" : "diverted",
+            "type" : {
+              "dataType" : "String",
+              "dataStructure" : "Singleton"
+            }
+          }, {
+            "name" : "air_time",
+            "type" : {
+              "dataType" : "Decimal",
+              "dataStructure" : "Singleton"
+            }
+          }, {
+            "name" : "distance",
+            "type" : {
+              "dataType" : "Decimal",
+              "dataStructure" : "Singleton"
+            }
+          }, {
+            "name" : "arr_delay_new",
+            "type" : {
+              "dataType" : "Decimal",
+              "dataStructure" : "Singleton"
+            },
+            "annotation" : { }
+          } ]
+        }, {
+          "name" : "Weather",
+          "parents" : [ ],
+          "pkg" : "package",
+          "attributes" : [ {
+            "name" : "wban",
+            "type" : {
+              "dataType" : "String",
+              "dataStructure" : "Singleton"
+            }
+          }, {
+            "name" : "date",
+            "type" : {
+              "dataType" : "String",
+              "dataStructure" : "Singleton"
+            }
+          }, {
+            "name" : "time",
+            "type" : {
+              "dataType" : "String",
+              "dataStructure" : "Singleton"
+            }
+          }, {
+            "name" : "skycondition",
+            "type" : {
+              "dataType" : "String",
+              "dataStructure" : "Singleton"
+            }
+          }, {
+            "name" : "windspeed",
+            "type" : {
+              "dataType" : "String",
+              "dataStructure" : "Singleton"
+            }
+          }, {
+            "name" : "winddirection",
+            "type" : {
+              "dataType" : "String",
+              "dataStructure" : "Singleton"
+            }
+          } ]
+        } ]
+      }
+    }
+  },
+  "version" : {
+    "value" : "1.2"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "storage" : {
+    "@class" : "ObjectStorage",
+    "resourceId" : "flight_osb",
+    "name" : "flight_osb",
+    "description" : "",
+    "kind" : "Storage",
+    "type" : "ObjectStorage",
+    "resourcePath" : "Storage/flight_osb.json",
+    "config" : {
+      "bucket" : "flightosbdre93",
+      "delegations" : [ {
+        "name" : "SemanticGraphIndex.DOSAccount.2",
+        "permission" : "read"
+      }, {
+        "name" : "PPES.DosAccount",
+        "permission" : "execute"
+      }, {
+        "name" : "DatasetGovernance",
+        "permission" : "read"
+      } ]
+    }
+  },
+  "version" : {
+    "value" : "1.2"
+  }
+}
